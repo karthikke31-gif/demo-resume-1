@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Karthik K E
+ I'm Karthik K E
 
 ## 📊 Aspiring Data Scientist | Data Analyst | Machine Learning Enthusiast
 
@@ -25,12 +25,6 @@ Currently working at **Wells Fargo** as a Loan Servicing Representative, where I
 
 ### 📂 Featured Projects
 - 📌 **[Vitamin D Deficiency Healthcare Analysis](https://github.com/username/repo)** – Data cleaning, exploratory data analysis, and prediction modeling.
-
----
-
-### 📈 GitHub Stats
-![Karthik's GitHub stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=radical)  
 
 ---
 
